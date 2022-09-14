@@ -3,7 +3,7 @@
 ```
 class Solution {
     public boolean find(int c ) {
-       int a = 0, b = mySqrt(c);
+       int a = 1, b = mySqrt(c);
        //c直接开方完成 那就肯定存在两个数 一个是 0 另一个是求出来的b
        if(b*b==c) return true;
        while( a < c) {
